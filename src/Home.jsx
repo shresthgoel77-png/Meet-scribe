@@ -28,10 +28,10 @@ export function Hero() {
     <section className="hero">
       <JellyfishCanvas />
       <div className="hero-content">
-        <h1>The Privacy-First AI Meeting Assistant &amp; Note Taker</h1>
+        <h1>Your Local-First AI Meeting Assistant &amp; Note Taker</h1>
         <p className="hero-description">
-          MeetScribe records, transcribes, and summarizes meetings, 100% on your
-          device. Audio and data never leave. Private, secure, in your control.
+          MeetScribe turns meeting audio into structured transcripts and
+          summaries locally. Complete privacy and control on your hardware
         </p>
         <div className="hero-actions">
           <a className="button gradient-button" href="#download">
