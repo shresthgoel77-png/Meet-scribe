@@ -36,7 +36,7 @@ export function Hero() {
         <div className="hero-actions">
           <a className="button gradient-button" href="#download">
             <Download size={18} />
-            Download MeetScribe
+            Get Started
           </a>
         </div>
       </div>

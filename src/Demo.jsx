@@ -65,7 +65,7 @@ export default function Demo() {
     >
       <div className="scene">
         <div className="scene-heading">
-          <h2>The full meeting workflow, 100% local</h2>
+          <h2>End-to-end meeting intelligence, entirely on-device</h2>
           <div
             className="workflow-tabs"
             role="tablist"
